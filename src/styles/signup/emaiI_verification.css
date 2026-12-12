@@ -199,7 +199,7 @@ header {
    medium screen 
 ========================= */
 
-@media (min-width: 470px) and (max-width: 800px) {
+@media (min-width: 500px) and (max-width: 800px) {
     main {
         width: 90%;
     }
@@ -211,7 +211,7 @@ header {
     
     .right-side h1 {
         font-size: 25px;
-        margin-left: -10px;
+        margin-left: -5px;
     }
     
     .login-btn {
@@ -248,11 +248,11 @@ header {
     }
     
     .hero-content p {
-        font-size: 12px;
+        font-size: 13px;
     }
     
     .user-email {
-        font-size: 8px;
+        font-size: 15px;
     }
     
     #verified-btn {

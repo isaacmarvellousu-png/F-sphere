@@ -6,8 +6,7 @@ import {
 } from 'https://www.gstatic.com/firebasejs/12.18.0/firebase-auth.js';
 import { auth } from '../firebase_config.js';
 import {
-  hideSignupError,
-  displaySignupError
+  hideSignupError
 } from '../../utils/authErrorDisplayer.js';
 import { handleLoginError } from '../../utils/loginErrorHandler.js';
 import { lodingState } from '../../utils/auth_UI_helper.js';
