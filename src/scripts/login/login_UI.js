@@ -43,7 +43,7 @@ export function renderLoginPage() {
     let formHTML = `
         <div class="overlay">
         <div class="loading-container">
-            <div class="spiner"></div>
+            <div class="spinner"></div>
             <p>Loading...</p>
         </div>
     </div>
@@ -56,7 +56,7 @@ export function renderLoginPage() {
                     <span class="material-symbols-outlined">
                         Mail
                     </span>
-                    
+                    <label for="email" class="sr-only">Email address</label>
                     <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email" required>
                     
                 </div>
@@ -67,6 +67,7 @@ export function renderLoginPage() {
                         lock
                     </span>
                     
+                    <label for="password" class="sr-only">password</label>
                     <input type="password" id="password" name="password" placeholder="Password" autocomplete="new-password" required>
                     
                     <span class="material-symbols-outlined js-password-visibilityIcon">

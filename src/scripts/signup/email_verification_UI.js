@@ -36,7 +36,7 @@ export function renderhtml() {
 
         <div class="overlay">
             <div class="loading-container">
-                <div class="spiner"></div>
+                <div class="spinner"></div>
                 <p>loading...</p>
             </div>
         </div>
