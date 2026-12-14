@@ -36,9 +36,9 @@ export function renderLoginPage() {
             
         </div>
   `
-  
-  header.innerHTML = headerHTML;
-  
+
+    header.innerHTML = headerHTML;
+
     const main = document.querySelector("main");
     let formHTML = `
         <div class="overlay">
@@ -49,7 +49,7 @@ export function renderLoginPage() {
     </div>
       <section class="signin-form">
             
-            <form id="signin-form">
+            <form id="signin-form" method="post">
                 
                 <div class="input-group" id="email-input">
                     
@@ -131,7 +131,7 @@ export function renderLoginPage() {
 export function passwordVisibilityToggle() {
     let passwordInput = document.querySelector('#password');
     let passwordVisibilityIcon = document.querySelector('.js-password-visibilityIcon');
-    
+
     passwordVisibilityIcon.addEventListener('click', () => {
         if (passwordInput.type === 'password') {
             passwordInput.type = 'text';

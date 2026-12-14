@@ -12,14 +12,14 @@ export function renderSignupPage() {
    
     <section class="signup-form">
 
-            <form id="signup-form">
+            <form id="signup-form" method="post">
 
                 <div class="input-group">
 
                     <span class="material-symbols-outlined">
                         person
                     </span>
-
+                      <label for="first-name" class="sr-only">First name</label>
                     <input type="text" id="first-name" name="name" placeholder="Enter first name" autocomplete="name"
                         required>
 
@@ -30,19 +30,19 @@ export function renderSignupPage() {
                     <span class="material-symbols-outlined">
                         person
                     </span>
-
+                        <label for="last-name" class="sr-only">Last name</label>
                     <input type="text" id="last-name" name="name" placeholder="Enter last name" autocomplete="name"
                         required>
 
                 </div>
 
 
-                <div class="input-group" id="gamil-input">
+                <div class="input-group" id="email-input">
 
                     <span class="material-symbols-outlined">
                         mail
                     </span>
-
+                     <label for="email" class="sr-only">Email address</label>
                     <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email"
                         required>
 
@@ -54,7 +54,7 @@ export function renderSignupPage() {
                     <span class="material-symbols-outlined">
                         lock
                     </span>
-
+                          <label for="password" class="sr-only">password</label>
                     <input type="password" id="password" name="password" placeholder="Create a password"
                         autocomplete="new-password" required>
 
@@ -70,7 +70,8 @@ export function renderSignupPage() {
                     <span class="material-symbols-outlined">
                         lock
                     </span>
-
+                 
+                      <label for="confirm-password" class="sr-only">confirm password</label>
                     <input type="password" id="confirm-password" name="confirm-password"
                         placeholder="Confirm your password" autocomplete="new-password" required>
 

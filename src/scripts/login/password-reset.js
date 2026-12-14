@@ -5,6 +5,7 @@ import {
 } from '../../utils/authErrorDisplayer.js';
 import { handleLoginError } from '../../utils/loginErrorHandler.js';
 import { lodingState } from '../../utils/auth_UI_helper.js';
+import { renderPasswordResetHTML } from './password_reset_UI.js';
 let issendinglink = false;
 
 async function PasswordResetLinkLogic() {
@@ -26,6 +27,7 @@ async function PasswordResetLinkLogic() {
 }
 
 function initPasswordReset() {
+   renderPasswordResetHTML();
   const resetPasswordButton = document.querySelector(".reset-link-btn");
   resetPasswordButton.addEventListener("click", (event) => {
     event.preventDefault();
