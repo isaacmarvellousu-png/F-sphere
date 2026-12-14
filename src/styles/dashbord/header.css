@@ -1,0 +1,167 @@
+/* CSS Reset */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    align-items: center;
+    font-size: 16px;
+    font-family: inter, arial;
+}
+
+button {
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    height: 100px;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.left-section {
+    display: flex;
+    flex-direction: row;
+    padding-top: 10px;
+}
+
+.middle-section {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.right-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.right-section nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo {
+    width: 80px;
+}
+
+.logo img {
+    width: 100%;
+    height: auto
+}
+
+.project-name-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.project-name-container h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.project-name-container span {
+    font-size: 0.9rem;
+    color: #202020;
+}
+
+
+.search-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 8px;
+    width: 90%;
+    border: #bec4c5 1px solid;
+    height: 40px;
+    border-radius: 30px;
+    padding: 7px;
+    box-sizing: border-box;
+}
+
+.search-bar input:focus {
+    border: 1px solid #0d3792;
+    box-shadow: 2px 1px 4px #1207b1;
+}
+
+.search-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 6px;
+    border-radius: 40px;
+}
+
+form {
+    width: 100%;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.notification button {
+    background: none;
+    border: none;
+    position: relative;
+}
+
+.count {
+    position: absolute;
+    top: 30px;
+    right: 75px;
+
+    background-color: red;
+    color: white;
+
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+}
+
+.notification-icon {
+    font-size: 30px;
+    color: #202020;
+}
+
+.profile{
+    background: none;
+    border: none;
+}
+.profile img{
+    border-radius: 60%;
+    background: none;
+    border: none;
+    width: 50px;
+    height: 50px;
+}
