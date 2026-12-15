@@ -1,0 +1,130 @@
+/* navbar styles */
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 5px 0px 0px 20px;
+    max-width: 200px;
+    height: 100vh;
+    gap: 30px;
+    box-shadow: 1px 2px 4px rgb(199, 195, 195);
+    border: solid 1px rgb(199, 195, 195);
+    border-radius: 15px;
+    margin-left: 6px;
+    margin-top: 5px;
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+.nav-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.nav-btn {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    padding: 10px 0;
+    transition: 0.2s ease;
+    font-size: 16px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.nav-btn:hover {
+    background-color: #1207b1;
+    padding: 10px 15px;
+    border-radius: 10px;
+    color: white;
+    transform: scale(1.05);
+}
+
+.nav-btn:active {
+    background-color: #1207b1af;
+    transform: scale(0.95);
+}
+
+.community {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 15px;
+    background: linear-gradient(to bottom,
+            rgba(0, 53, 168, 0.322) 0%,
+            #ffffff 80%);
+    box-shadow: 2px 2px 4px rgb(199, 195, 195);
+    border: solid 1px rgb(199, 195, 195);
+}
+
+.community-container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.community-container h1 {
+    font-size: 18px;
+}
+
+.community-container span {
+    font-size: 40px;
+    color: #1207b1;
+    font-weight: bold;
+}
+
+.community-container p {
+    font-size: 14px;
+}
+
+.community-btn-container{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+.community-btn{
+    background-color: #1207b1;
+    border-radius: 20px;
+    color: white;
+    padding: 10px;
+    transition: 0.2s ease;
+}
+
+.community-btn:hover{
+  transform: scale(1.05);
+  background-color: white;
+  color: black;
+}
+
+.community-btn:active{
+  transform: scale(0.95);
+  background-color:#1207b1;
+  color:white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #b9b8b8;
+    border-radius: 10px;
+}
+
+/* When hovering over the scrollbar */
+::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
